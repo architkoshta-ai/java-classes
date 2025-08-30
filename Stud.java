@@ -50,9 +50,18 @@ class Stud{
 
     public static void main(String[] args) {
         char var = 'y';
-        if char var
-
+        if  (var >= 'a' && var <= 'z')
+            System.out.println(var + ": is lower case");
+        if (var >= 'A' && var <= 'Z')
+            System.out.println(var + ": is upper case"); 
+    
+    }
+        
 }
+              
+
+
+
 
 
 
